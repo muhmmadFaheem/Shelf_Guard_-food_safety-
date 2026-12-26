@@ -31,7 +31,7 @@ $$\text{Shelf Life}_{T_2} = \text{Shelf Life}_{T_1} \times Q_{10}^{\left(\frac{T
 * **Test Accuracy:** **97.92%** across 2,698 unseen test images, with high recall on spoiled classes (`rottenbanana`: 100%, `rottenapples`: 98.17%, `rottenoranges`: 96.77%).
 
 <p align="center">
-  <img src="screenshots/shelfguard_confusion_matrix.png" alt="Confusion Matrix" width="600"/>
+  <img src="shelfguard_confusion_matrix.png" alt="Confusion Matrix" width="600"/>
 </p>
 
 📓 **[Open Google Colab Training Notebook](shelf_guard_food.ipynb)**
@@ -40,9 +40,9 @@ $$\text{Shelf Life}_{T_2} = \text{Shelf Life}_{T_1} \times Q_{10}^{\left(\frac{T
 
 ## 📱 App Screenshots
 <p align="center">
-  <img src="screenshots/fresh_scan.jpg" alt="Fresh Produce Scan" width="260"/>
+  <img src="fresh_scan.jpg" alt="Fresh Produce Scan" width="260"/>
   &nbsp;&nbsp;&nbsp;
-  <img src="screenshots/spoiled_scan.jpg" alt="Spoiled Produce Scan" width="260"/>
+  <img src="rotten_scan.jpg" alt="Spoiled Produce Scan" width="260"/>
 </p>
 
 ---
