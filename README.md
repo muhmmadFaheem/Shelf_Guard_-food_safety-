@@ -1,8 +1,11 @@
 # 🛡️ ShelfGuard AI — Food Freshness & Shelf-Life Predictor
 
-[![Flutter](https://shields.io)](https://flutter.dev)
-[![TFLite](https://shields.io)](https://tensorflow.org)
-[![Domain](https://shields.io)](#)
+<p align="left">
+  <img src="https://shields.io" alt="Flutter" />
+  <img src="https://shields.io" alt="TensorFlow Lite" />
+  <img src="https://shields.io" alt="Domain" />
+</p>
+
 
 
 **ShelfGuard AI** is an offline mobile decision-support app built with **Flutter**, **TensorFlow Lite**, and **Q₁₀ spoilage kinetics** to reduce household food waste, prevent unsafe consumption, and track carbon footprint savings.
