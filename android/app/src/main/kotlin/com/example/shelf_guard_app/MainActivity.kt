@@ -1,0 +1,5 @@
+package com.example.shelf_guard_app
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
