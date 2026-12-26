@@ -49,7 +49,7 @@ $$\text{Shelf Life}_{T_2} = \text{Shelf Life}_{T_1} \times Q_{10}^{\left(\frac{T
 
 ## 🚀 Setup & Installation
 ```bash
-git clone https://github.com
+git clone https://github.com/muhmmadFaheem/Shelf_Guard_-food_safety-.git
 cd Shelf_Guard_-food_safety-
 flutter pub get
 flutter run
