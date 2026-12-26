@@ -4,6 +4,7 @@
 [![TFLite](https://shields.io)](https://tensorflow.org)
 [![Domain](https://shields.io)](#)
 
+
 **ShelfGuard AI** is an offline mobile decision-support app built with **Flutter**, **TensorFlow Lite**, and **Q₁₀ spoilage kinetics** to reduce household food waste, prevent unsafe consumption, and track carbon footprint savings.
 
 ---
