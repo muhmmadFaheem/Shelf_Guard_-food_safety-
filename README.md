@@ -1,7 +1,5 @@
 # 🛡️ ShelfGuard AI — Food Freshness & Shelf-Life Predictor
 
-# 🛡️ ShelfGuard AI — Food Freshness & Shelf-Life Predictor
-
 **`📱 Flutter 3.x`** &nbsp; **`🧠 TensorFlow Lite (MobileNetV2)`** &nbsp; **`🌱 Food Science & Q₁₀ Kinetics`**
 
 
