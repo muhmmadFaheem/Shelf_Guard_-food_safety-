@@ -12,7 +12,7 @@ class ScanController extends ChangeNotifier {
   File? selectedImage;
   ScanResultModel? currentResult;
   bool isLoading = false;
-  bool isColdStorage = false; // Room Temp (25°C) vs Fridge (4°C)
+  bool isColdStorage = false; 
   double totalCo2Saved = 0.0;
   int itemsSavedCount = 0;
 
@@ -44,7 +44,7 @@ class ScanController extends ChangeNotifier {
     final String item = label.replaceAll('fresh', '').replaceAll('rotten', '').toUpperCase();
 
     double shelfLife = isFresh ? _calculateQ10ShelfLife(item) : 0.0;
-    double co2 = isFresh ? 0.45 : 0.0; // Avg 0.45 kg CO2e saved per prevented fruit waste
+    double co2 = isFresh ? 0.45 : 0.0;
 
     if (isFresh) {
       totalCo2Saved += co2;
@@ -66,8 +66,8 @@ class ScanController extends ChangeNotifier {
 
   // Food Science Q10 Equation: R2 = R1 * Q10^((T1 - T2)/10)
   double _calculateQ10ShelfLife(String item) {
-    const double q10 = 2.2; // Standard biological spoilage Q10 for produce
-    const double refTemp = 25.0; // Ambient temperature (°C)
+    const double q10 = 2.2; 
+    const double refTemp = 25.0; 
     final double storageTemp = isColdStorage ? 4.0 : 25.0;
 
     double baseDaysAt25C = 3.0;

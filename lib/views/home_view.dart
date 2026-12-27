@@ -66,7 +66,6 @@ class HomeView extends StatelessWidget {
             ),
             const SizedBox(height: 16),
 
-            // Image Preview Box
             Container(
               height: 240,
               width: double.infinity,
@@ -110,7 +109,6 @@ class HomeView extends StatelessWidget {
             ),
             const SizedBox(height: 20),
 
-            // AI & Food Science Output
             if (controller.isLoading)
               const Center(child: CircularProgressIndicator(color: AppColors.primaryGreen))
             else if (controller.currentResult != null)
